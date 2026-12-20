@@ -15,10 +15,10 @@ jobs:
 
     steps:
       - name: 🔽 Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Generate index.html files recursively
-        uses: coyoteclan/directory-listing@main
+        uses: kazam0180/directory-listing@main
         with:
           target: 'public'
           ignore: |
