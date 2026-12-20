@@ -29,6 +29,7 @@ jobs:
           overwrite: true
           indexing: true
           footer: '<a href="/donate.html">Donate</a><br>Repository <a href="https://github.com/${{ github.repository }}">${{ github.repository }}</a>'
+          favicon: '<link rel="icon" href="/favicon.png" type="image/png">'
 
       - name: Generate Sitemap
         uses: cicirello/generate-sitemap@v1.10.3
